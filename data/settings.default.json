@@ -1,0 +1,30 @@
+{
+  "aiMode": "local",
+  "api": {
+    "baseUrl": "https://token-plan-cn.xiaomimimo.com/v1",
+    "apiKey": "",
+    "model": "mimo-v2.6-pro",
+    "availableModels": ["mimo-v2.6-pro"],
+    "temperature": 0.8,
+    "maxTokens": 320
+  },
+  "local": {
+    "modelFileName": "qwen2.5-0.5b-instruct-q4_k_m.gguf",
+    "customModelPath": "",
+    "temperature": 0.75,
+    "maxTokens": 200,
+    "gpuLayers": "auto"
+  },
+  "playerName": "惑格",
+  "timeOfDay": "day",
+  "audio": {
+    "bgmEnabled": true,
+    "bgmVolume": 0.35,
+    "sfxEnabled": true,
+    "sfxVolume": 0.5
+  },
+  "graphics": {
+    "zoom": 1.35,
+    "showMinimap": true
+  }
+}

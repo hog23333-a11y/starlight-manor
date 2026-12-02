@@ -1,0 +1,39 @@
+{
+  "name": "starlight-manor",
+  "version": "1.0.0",
+  "private": true,
+  "description": "星屿大宅 · Starlight Manor — 2D Pixel Cozy AI Life-Sim Desktop Game",
+  "main": "dist-electron/main.mjs",
+  "scripts": {
+    "process-sprites": "node scripts/process-sprites.mjs",
+    "download-model": "node scripts/download-local-model.mjs",
+    "build:electron": "node scripts/build-electron.mjs",
+    "build:renderer": "vite build",
+    "build": "npm.cmd run build:renderer && npm.cmd run build:electron",
+    "dev": "concurrently -k \"vite\" \"wait-on http://localhost:5173 && npm.cmd run build:electron && electron .\"",
+    "start": "npm.cmd run build && electron .",
+    "package:win": "npm.cmd run build && electron-builder --win dir",
+    "package:installer": "npm.cmd run build && electron-builder --win nsis"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "node-llama-cpp": "^3.10.0",
+    "phaser": "^3.88.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "@vitejs/plugin-react": "^4.3.4",
+    "concurrently": "^9.1.2",
+    "electron": "^35.2.0",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.25.0",
+    "sharp": "^0.33.5",
+    "typescript": "^5.8.2",
+    "vite": "^6.2.0",
+    "wait-on": "^8.0.2"
+  }
+}

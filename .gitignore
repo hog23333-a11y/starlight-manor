@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-electron/
+release/
+models/*.gguf
+local.seed.json
+*.log
+*.zip

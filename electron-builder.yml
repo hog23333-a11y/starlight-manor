@@ -1,0 +1,29 @@
+appId: com.starlightmanor.game
+productName: Starlight Manor
+directories:
+  output: release
+  buildResources: assets
+files:
+  - dist/**/*
+  - dist-electron/**/*
+  - package.json
+asarUnpack:
+  - node_modules/node-llama-cpp/**/*
+  - node_modules/@node-llama-cpp/**/*
+extraResources:
+  - from: models
+    to: models
+    filter:
+      - "*.gguf"
+  - from: data
+    to: data
+    filter:
+      - "*.json"
+win:
+  target:
+    - dir
+  signAndEditExecutable: false
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  shortcutName: Starlight Manor
